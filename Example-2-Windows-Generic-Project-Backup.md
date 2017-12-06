@@ -1,0 +1,10 @@
+```
+<baco>
+	<source>
+		<path>.\</path>
+		<alias></alias>
+		<omit>*\backup\</omit>
+	</source>
+	<destination>backup</destination>
+</baco>
+```
